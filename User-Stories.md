@@ -1,0 +1,13 @@
+This page is intended to be used to document the user stories we have garnered to aid in the development of the software for the customer.
+
+# Overall Software User Story
+ This software is designed to be an email client for users to send and receive emails based on user specifications.
+
+##User should be able to Login to software using email address and password.
+
+### Failed Login
+As an **OFFICE USER** I entered my email address but typed the wrong password.
+
+#### Verify
+User should be notified that they have not authenticated and should try again.
+
