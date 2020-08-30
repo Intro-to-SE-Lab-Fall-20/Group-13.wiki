@@ -11,3 +11,9 @@ As an **OFFICE USER** I entered my email address but typed the wrong password.
 #### Verify
 User should be notified that they have not authenticated and should try again.
 
+### Successful Login
+As an **OFFICE USER** I entered my email address and password and should be able to access my email.
+
+#### Verify
+User should enter their valid email address and valid password. The application should properly authenticate the user and deliver the standard view of all the user emails.
+
