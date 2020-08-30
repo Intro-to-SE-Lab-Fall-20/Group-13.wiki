@@ -23,6 +23,12 @@ As an **OFFICE USER** I expect to see all my emails upon opening the software.
 #### Verify
 A valid user should be presented with 15 of their most recent emails upon opening the application.
 
+### Search Emails
+As an **OFFICE USER** I expect to be able to enter a query in a search box and hit search to display relevant emails.
+
+#### Verify
+When a query is entered into the search box on the view and the search button is hit, the display all emails should be limited to displaying relevant emails. If no emails are relevant, a message should alert that no relevant emails were found.
+
 ### Emails should be downloaded from mail server on open
 As an **OFFICE USER** I expect my emails to be downloaded from mail server when I open my email.
 
