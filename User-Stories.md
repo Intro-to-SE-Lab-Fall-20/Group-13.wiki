@@ -23,3 +23,11 @@ As an **OFFICE USER** I expect to see all my emails upon opening the software.
 #### Verify
 A valid user should be presented with 15 of their most recent emails upon opening the application.
 
+### Emails should be downloaded from mail server on open
+As an **OFFICE USER** I expect my emails to be downloaded from mail server when I open my email.
+
+#### Verify
+A valid user who is logged in should have new emails downloaded from the mail server.
+
+
+
