@@ -1,4 +1,4 @@
-##08/28/2020
+## 08/28/2020
 Met with team in our lab. Discussed project with Rayhan and were advised to move many details to the WIKI on Github. Trey, Chad, Joe and William attended the Webex.
 
 ## 08/23/2020 
