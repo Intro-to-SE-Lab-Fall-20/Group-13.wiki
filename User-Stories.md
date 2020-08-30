@@ -39,7 +39,21 @@ A valid user should be able to click the subject line on a single email and open
 As an **OFFICE USER** I expect to be able to forward a single email when reading.
 
 #### Verify
-A valid user should be able to click forward on an individual email when reading. This should open a new window with the email body and subject copied. FW: should be added in front of the subject line and the body should have "FORWARDED" added in front of the body. User should be able to add email address and hit send.
+A valid user should be able to click forward on an individual email when reading. This should open a new window with the email body and subject copied. FW: should be added in front of the subject line and the body should have "FORWARDED" added in front of the body. User should be able to add an email address and hit send.
+
+### Send Email
+As an **OFFICE USER** I expect when I hit send on a new email it will be sent to the address in the TO address field.
+
+#### Verify
+A valid user should be able to hit send on a new email and the email will be sent through the mail server to the email address in the TO field.
+
+#### Create New Email
+As an ***OFFICE USER*** I expect to create new emails.
+
+### Verify
+A valid user should be able to create a new email, where a new view opens with a TO, Subject, and Body field are editable. There should also be a send button displayed to the user. This button should complete the Send Email story.
+
+
 
 
 
