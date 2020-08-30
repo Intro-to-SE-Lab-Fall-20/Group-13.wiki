@@ -17,3 +17,9 @@ As an **OFFICE USER** I entered my email address and password and should be able
 #### Verify
 User should enter their valid email address and valid password. The application should properly authenticate the user and deliver the standard view of all the user emails.
 
+### View all emails upon opening view
+As an **OFFICE USER** I expect to see all my emails upon opening the software.
+
+#### Verify
+A valid user should be presented with 15 of their most recent emails upon opening the application.
+
