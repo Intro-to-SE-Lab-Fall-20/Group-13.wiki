@@ -1,4 +1,5 @@
-## 09/18/2020 Met with team, Chad, Trey and William via Google Meet, Joe Howard via email. Discussed routes for app.py and the assigned issues. Addressed issues with Docker and with the creds.py file. Everyone is off to work on their issues. Great meeting with lots of of participation by all.
+## 09/18/2020 
+Met with team, Chad, Trey and William via Google Meet, Joe Howard via email. Discussed routes for app.py and the assigned issues. Addressed issues with Docker and with the creds.py file. Everyone is off to work on their issues. Great meeting with lots of of participation by all.
 
 
 ## 08/28/2020
