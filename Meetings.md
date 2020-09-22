@@ -1,3 +1,7 @@
+## 09/22/2020 PM Meeting
+
+Joe, Chad, William joined meet and Trey by email. Discussed Sprint 2 and project assignments.
+
 ## 09/22/2020 
 Joe and Chad met via telephone, Trey and William joined via email. Discussed bug with Joe, sent schedule completion notes to team. Working through rubric to assess and implement changes before due date.
 
