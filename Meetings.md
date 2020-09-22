@@ -1,4 +1,5 @@
-## 09/22/2020 Joe and Chad met via telephone, Trey and William joined via email. Discussed bug with Joe, sent schedule completion notes to team. Working through rubric to assess and implement changes before due date.
+## 09/22/2020 
+Joe and Chad met via telephone, Trey and William joined via email. Discussed bug with Joe, sent schedule completion notes to team. Working through rubric to assess and implement changes before due date.
 
 ## 09/18/2020 
 Met with team, Chad, Trey and William via Google Meet, Joe Howard via email. Discussed routes for app.py and the assigned issues. Addressed issues with Docker and with the creds.py file. Everyone is off to work on their issues. Great meeting with lots of of participation by all.
@@ -8,7 +9,7 @@ Met with team, Chad, Trey and William via Google Meet, Joe Howard via email. Dis
 Met with team in our lab. Discussed project with Rayhan and were advised to move many details to the WIKI on Github. Trey, Chad, Joe and William attended the Webex.
 
 ## 08/23/2020 
-Met online with Trey, Chad, William and Joe. Assigned responsibilities for project. Built out prototype SRS document waiting for more info. Launched basic Docker container and sicussed technology. Worked through Docker installation issue on user machines
+Met online with Trey, Chad, William and Joe. Assigned responsibilities for project. Built out prototype SRS document waiting for more info. Launched basic Docker container and discussed technology. Worked through Docker installation issue on user machines
 
 **** From Google Document
 ## 08/21 Met on Friday vi Google Meet - Chad, Joe, William
