@@ -1,3 +1,5 @@
+## 09/22/2020 Joe and Chad met via telephone, Trey and William joined via email. Discussed bug with Joe, sent schedule completion notes to team. Working through rubric to assess and implement changes before due date.
+
 ## 09/18/2020 
 Met with team, Chad, Trey and William via Google Meet, Joe Howard via email. Discussed routes for app.py and the assigned issues. Addressed issues with Docker and with the creds.py file. Everyone is off to work on their issues. Great meeting with lots of of participation by all.
 
