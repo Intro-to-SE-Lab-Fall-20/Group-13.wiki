@@ -1,3 +1,6 @@
+## 09/23/2020 Meeting
+Chad and William met this afternoon to discuss the class diagrams and Nylas documentation.
+
 ## 09/22/2020 PM Meeting
 
 Joe, Chad, William joined meet and Trey by email. Discussed Sprint 2 and project assignments.
