@@ -1,3 +1,6 @@
+## 09/24/2020 10:00PM Meeting
+Chad, Trey, Joe, William meeting by Google meet to discuss the project.
+
 ## 09/24/2020 Meeting
 Chad and Joe meeting to prepare for lab.
 
