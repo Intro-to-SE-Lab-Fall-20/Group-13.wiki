@@ -1,3 +1,6 @@
+## 09/24/2020 Meeting
+Chad and Joe meeting to prepare for lab.
+
 ## 09/23/2020 Meeting
 Chad and William met this afternoon to discuss the class diagrams and Nylas documentation.
 
