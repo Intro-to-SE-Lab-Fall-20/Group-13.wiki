@@ -1,3 +1,6 @@
+## 10/16/2020 Meeting
+Joe, Chad, Trey, William Meet to discuss Sprint 3
+
 ## 09/25/2020 Meeting
 Joe, Chad, Trey, William had meeting to discuss Sprint 2 deliverables. Chad continue coding. Trey and William will provide Joe additional details. Joe to submit all docs including Diagrams PDF and other relevant docs.
 
