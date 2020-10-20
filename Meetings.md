@@ -1,3 +1,9 @@
+## 10/19/2020 Meeting
+Chad, Joe   Discuss Sprint #3 Code review.
+
+## 10/17/2020 Meeting
+Chad, Joe   Discuss email send bug Issue #23 created for tracking.
+
 ## 10/16/2020 Meeting
 Joe, Chad, Trey, William Meet to discuss Sprint 3
 
