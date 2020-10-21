@@ -1,3 +1,6 @@
+## 10/21/2020 Meeting
+Chad and Joe discussing software and planning test plan.
+
 ## 10/19/2020 Meeting
 Chad, Joe   Discuss Sprint #3 Code review.
 
