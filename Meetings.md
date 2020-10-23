@@ -1,3 +1,6 @@
+## 10/23/2020 Meeting
+Chad, Will, Joe Plan for Sprint 4.
+
 ## 10/21/2020 Meeting
 Chad and Joe review outstanding issues and verify test criteria is met with dry-run demo.
 
