@@ -1,3 +1,12 @@
+## 11/3/2020 Meeting
+Chad, Joe Test 3 DOS timeouts for Sprint 4.
+
+## 11/02/2020 Meeting
+Chad, Joe Test Note Taker capability for Sprint 4.
+
+## 10/23/2020 Meeting
+Chad, Will, Joe Plan for Sprint 4.
+
 ## 10/23/2020 Meeting
 Chad, Will, Joe Plan for Sprint 4.
 
