@@ -1,3 +1,15 @@
+## 11/13/2020 Meeting
+Chad, Joe Dry run for all Sprint 4.
+
+## 11/9/2020 Meeting
+Chad, Joe Test 6 login/logout between Note Taker and Email forced relogin for Sprint 4.
+
+## 11/9/2020 Meeting
+Chad, Joe Test 5 logout of Note Taker to Email and vice versa timeouts for Sprint 4.
+
+## 11/6/2020 Meeting
+Chad, Joe Test 4 DOS validated for Sprint 4.
+
 ## 11/3/2020 Meeting
 Chad, Joe Test 3 DOS timeouts for Sprint 4.
 
